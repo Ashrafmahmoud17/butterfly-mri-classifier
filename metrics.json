@@ -1,0 +1,29 @@
+{
+  "butterfly": {
+    "val_accuracy": 0.922,
+    "test_accuracy": 0.936,
+    "classes": 100,
+    "train_images": 12594,
+    "test_images": 500,
+    "model": "swin_tiny_patch4_window7_224 frozen + head 768-512-100, 7 epochs"
+  },
+  "mri": {
+    "val_accuracy": 0.9866,
+    "test_accuracy": 0.9425,
+    "per_class_test_accuracy": {
+      "glioma": 0.795,
+      "meningioma": 0.975,
+      "notumor": 1.0,
+      "pituitary": 1.0
+    },
+    "classes": [
+      "glioma",
+      "meningioma",
+      "notumor",
+      "pituitary"
+    ],
+    "train_images": 5600,
+    "test_images": 1600,
+    "model": "google/vit-base-patch16-224 full fine-tune, 15 epochs, lr 2e-5"
+  }
+}
